@@ -1,8 +1,60 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T03:20:56+00:00",
-  "item_count": 5092,
+  "generated_at": "2026-12-05T10:55:26+00:00",
+  "item_count": 5097,
   "items": [
+    {
+      "archive_item": "samsung-opensource-14394",
+      "models": [
+        "SM-X946B"
+      ],
+      "firmware_versions": [],
+      "files": [
+        {
+          "name": "SM-X946B_17_Opensource.zip",
+          "size": 375017608,
+          "sha1": "3920c0eeea861d09b7ec3d109f14db676b91b9fa",
+          "md5": "f2c310cf93cf0bfdb6a992a6067315aa",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "archive_item": "samsung-opensource-14393",
+      "models": [],
+      "firmware_versions": [],
+      "files": []
+    },
+    {
+      "archive_item": "samsung-opensource-14392",
+      "models": [
+        "SM-F9360"
+      ],
+      "firmware_versions": [],
+      "files": [
+        {
+          "name": "SM-F9360_HKTW_16_Opensource.zip",
+          "size": 606826407,
+          "sha1": "f77a3ecfd08ded22b61e9d1bf0ecbb64b8ab95b4",
+          "md5": "474cae3755770b97edffe4e82f6e9d77",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "archive_item": "samsung-opensource-14391",
+      "models": [],
+      "firmware_versions": [],
+      "files": [
+        {
+          "name": "HW-LS70H.zip",
+          "size": 669087792,
+          "sha1": "718330096bf43893369f958fa9cb8bf0ed553e83",
+          "md5": "71f5ee6b5d60e67c25cd276bc9339054",
+          "source": "original"
+        }
+      ]
+    },
     {
       "archive_item": "samsung-opensource-14390",
       "models": [
@@ -23758,21 +23810,67 @@
       ],
       "firmware_versions": [
         "E346BXXS9EYK1",
+        "E346BXXSAEZA2",
+        "E346BXXSBEZB3",
         "E346BXXSCEZD8",
         "M346B1DXS9EYK1",
+        "M346B1DXSAEZA2",
+        "M346B1DXSBEZB3",
         "M346B1DXSCEZD8",
         "M346B2XUS9EYK1",
+        "M346B2XUSAEZA2",
+        "M346B2XUSBEZB3",
         "M346B2XUSCEZD8",
+        "M346B2ZHS9EYK1",
+        "M346B2ZHSAEZA2",
+        "M346B2ZHSBEZB3",
         "M346B2ZHSCEZD8",
         "M346BXXS9EYK1",
+        "M346BXXSAEZA2",
+        "M346BXXSBEZB3",
         "M346BXXSCEZD8"
       ],
       "files": [
+        {
+          "name": "SM-E346B_SWA_16_Opensource_dts.zip",
+          "size": 111709,
+          "sha1": "32cf61fb52d7f8e392905cee83b438f234fd13ea",
+          "md5": "d82cf2c4bd44e958acb14b46f03d5a3c",
+          "source": "original"
+        },
+        {
+          "name": "SM-M346B2_16_Opensource_M346B2ZHS9EYK1.zip",
+          "size": 30616,
+          "sha1": "d10ea136b587731003459bd64455ed15a568fd1f",
+          "md5": "a86f005c07b1648dbc61c585716e7db6",
+          "source": "original"
+        },
+        {
+          "name": "SM-M346B2_16_Opensource_M346B2ZHSAEZA2_E346BXXSAEZA2_M346BXXSAEZA2_M346B1DXSAEZA2_M346B2XUSAEZA2.zip",
+          "size": 106845,
+          "sha1": "ae6413badac45bb1e4895238b4bba6c46c913799",
+          "md5": "8a0b9e2cbc2243c6fc205136b10c86f8",
+          "source": "original"
+        },
+        {
+          "name": "SM-M346B2_16_Opensource_M346B2ZHSBEZB3_E346BXXSBEZB3_M346BXXSBEZB3_M346B1DXSBEZB3_M346B2XUSBEZB3.zip",
+          "size": 123762,
+          "sha1": "4b9edbb7e6686ee7d9f2ee697814eabce38523e4",
+          "md5": "80d7e4a5a70cac26d3a054a511adf755",
+          "source": "original"
+        },
         {
           "name": "SM-M346B2_16_Opensource_M346B2ZHSCEZD8_E346BXXSCEZD8_M346BXXSCEZD8_M346B1DXSCEZD8_M346B2XUSCEZD8.zip",
           "size": 143235,
           "sha1": "12b2bc41a8b4ee9cab3e12bdea4328b18962064a",
           "md5": "6914ff4785fd6d90b8ac41a295cbf2df",
+          "source": "original"
+        },
+        {
+          "name": "SM-M346B2_16_Opensource_dts.zip",
+          "size": 110185,
+          "sha1": "1c84a6467e0db906c297241166e598bd81ac49c1",
+          "md5": "04a52749c3f99c42072e3a1acc27b62e",
           "source": "original"
         },
         {
@@ -23787,6 +23885,13 @@
           "size": 135726,
           "sha1": "dc74980959a470c2a9dd198ee9f90ff5c97d4081",
           "md5": "14b12940d85256458cf5f6400566a4aa",
+          "source": "original"
+        },
+        {
+          "name": "SM-M346B_M346B1_16_Opensource_dts.zip",
+          "size": 112748,
+          "sha1": "c8859d594543114ca0cfe73f9d91573b2ab1b541",
+          "md5": "940aea45005f6de33b22b76310a11e4e",
           "source": "original"
         }
       ]
@@ -33533,6 +33638,8 @@
         "SM-F9360"
       ],
       "firmware_versions": [
+        "F9360ZSS8IZA1",
+        "F9360ZSS9IZB6",
         "F9360ZSS9IZC1",
         "F9360ZSS9IZD1",
         "F9360ZSSAIZE2",
@@ -33546,6 +33653,20 @@
           "size": 606811489,
           "sha1": "09a22a774c47bfef9ab531a5ff65a114d5708f5b",
           "md5": "4e0d4f32c7a5657e39add04de82ae70a",
+          "source": "original"
+        },
+        {
+          "name": "SM-F9360_HKTW_16_Opensource_F9360ZSS8IZA1.zip",
+          "size": 115362,
+          "sha1": "9214e253205208577d9928141837f492aaa60d13",
+          "md5": "d857885ea7536ccb59bd90ecc4698f2c",
+          "source": "original"
+        },
+        {
+          "name": "SM-F9360_HKTW_16_Opensource_F9360ZSS9IZB6.zip",
+          "size": 239275,
+          "sha1": "e03683dbda8f44013599b09986d58de5382cdf60",
+          "md5": "efdf76ffb91ebba92f75c5c3b097fa54",
           "source": "original"
         },
         {
@@ -48014,6 +48135,22 @@
       ]
     },
     {
+      "archive_item": "samsung-opensource-13156",
+      "models": [],
+      "firmware_versions": [
+        "KANTSU2E"
+      ],
+      "files": [
+        {
+          "name": "24_DTV_KantSU2e.zip",
+          "size": 944591244,
+          "sha1": "757afc57ff42fb6d79d741739a29946a908b03af",
+          "md5": "4da15bf0ebfebfc0fde45ef4100c5c80",
+          "source": "original"
+        }
+      ]
+    },
+    {
       "archive_item": "samsung-opensource-13155",
       "models": [
         "SM-T220",
@@ -53363,7 +53500,15 @@
       "archive_item": "samsung-opensource-12972",
       "models": [],
       "firmware_versions": [],
-      "files": []
+      "files": [
+        {
+          "name": "25_DTV_X22UD.zip",
+          "size": 1068480676,
+          "sha1": "b094c94d6f6e8a18da7af089515acf9f06b4b510",
+          "md5": "cbdf45847a0b1ec594ea902d429b33b6",
+          "source": "original"
+        }
+      ]
     },
     {
       "archive_item": "samsung-opensource-12971",
